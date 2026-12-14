@@ -138,6 +138,7 @@ h3{font-size:1.2rem}
 .card .caps span{font-size:.72rem;border:1px solid var(--line);border-radius:6px;padding:2px 7px;color:var(--muted)}
 .card .btn{margin-top:auto;align-self:flex-start;padding:9px 16px;font-size:.88rem}
 
+.gallery{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-bottom:10px}.gallery figure{flex:0 0 88%;scroll-snap-align:start;min-width:0}.gallery img{border-radius:10px;border:1px solid var(--line)}.gallery figcaption{font-size:.82rem;color:var(--muted);margin-top:4px}.fb{border-left:4px solid var(--gold);padding:8px 14px;margin:12px 0;background:var(--chip);border-radius:0 10px 10px 0;font-size:.92rem}
 /* modal */
 dialog{border:0;border-radius:22px;max-width:860px;width:calc(100% - 28px);max-height:90vh;padding:0;background:var(--paper);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35)}
 dialog::backdrop{background:rgba(8,15,30,.6);backdrop-filter:blur(3px)}
@@ -290,7 +291,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
             <div><small>Gate</small><span>Sales &amp; BD</span></div>
             <div><small>Strength</small><span>Adaptive</span></div>
             <div><small>Building</small><span>Connected</span></div>
-            <div><small>Languages</small><span>VI · EN</span></div>
+            <div><small>Languages</small><span>VI · EN · ZH</span></div>
           </div>
           <div class="barcode" aria-hidden="true"></div>
         </div>
@@ -326,17 +327,16 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
           <li><span>University</span><span>RMIT University Vietnam</span></li>
           <li><span>Graduating</span><span>April 2027 (expected)</span></li>
           <li><span>Target role</span><span>Sales executive / BD trainee</span></li>
-          <li><span>Languages</span><span>Vietnamese (native) · English (RMIT English program)</span></li>
+          <li><span>Languages</span><span>Vietnamese (native) · English (RMIT English program) · Chinese (HSK 4)</span></li>
         </ul>
       </div>
       <div class="about-text reveal">
         <h2>Hello, I'm Vinh.</h2>
-        <p class="ph">[Draft, please rewrite in your own voice]</p>
         <p>I chose Global Business because I want to work where countries, cultures and customers meet. Across my degree I learned most from team projects: researching markets, building presentations and pitching ideas to an audience.</p>
         <p>A disappointing early result taught me to plan, ask for help and keep improving. That habit now shapes how I work, and it's why I see myself as <b>adaptive</b> first. The capability I'm working hardest on is being <b>connected</b>: building a professional network beyond the classroom.</p>
         <p>My goal is to start in international sales, learn the full sales cycle, and grow into a role that builds long-term partnerships between Vietnamese and overseas businesses.</p>
         <div class="tags">
-          <span class="tag">Market research</span><span class="tag">Presenting &amp; pitching</span><span class="tag">Cross-cultural communication</span><span class="tag">Excel (MOS certified)</span><span class="tag">Teamwork</span><span class="tag">Report writing</span>
+          <span class="tag">Market research</span><span class="tag">Presenting &amp; pitching</span><span class="tag">Cross-cultural communication</span><span class="tag">Chinese (HSK 4)</span><span class="tag">Excel (MOS certified)</span><span class="tag">Teamwork</span><span class="tag">Report writing</span>
         </div>
         <div class="values">
           <div class="value"><b>Customer first</b><span>Start from the client's problem, not the product.</span></div>
@@ -374,7 +374,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
     <h2>How I got here</h2>
     <p class="lead">The stops that changed how I work. Gold markers are turning points. Tap any stop to read what happened and what I took from it.</p>
     <div class="timeline">
-      <div class="stop turn reveal"><div class="when mono">Year 1 · <span class="ph">[Year]</span></div>
+      <div class="stop turn reveal"><div class="when mono">Year 1</div>
         <details open><summary>An early setback that changed my habits</summary>
           <p>A disappointing result on my first Business Decision Making assignment worried me. It also changed how I learn: I started assignments earlier, asked my lecturer for guidance, learned from seniors who had taken the course, studied with friends, and used AI and online resources to check my understanding.</p>
           <p class="lesson"><b>Lesson:</b> asking for help early is a skill, not a weakness.</p>
@@ -391,7 +391,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
         </details></div>
       <div class="stop turn reveal"><div class="when mono">November 2024</div>
         <details><summary>Talking to industry for the first time</summary>
-          <p>In Cross-Cultural Management my team interviewed three KPMG managers about communication between Korean leaders and Vietnamese staff. I presented the GLOBE framework section.</p>
+          <p>In Cross-Cultural Management my team interviewed three KPMG managers about communication between Korean leaders and Vietnamese staff, including a face-to-face conversation at KPMG's office. I presented the GLOBE framework section.</p>
           <p class="lesson"><b>Lesson:</b> good English is not enough; how a message lands depends on culture.</p>
         </details></div>
       <div class="stop reveal"><div class="when mono">Semester 2, 2025</div>
@@ -457,9 +457,10 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
     <div class="skillgrid">
       <div class="box reveal">
         <h3>Skill set</h3>
+        <div class="skillrow"><small>Languages</small><div class="tags"><span class="tag">Vietnamese (native)</span><span class="tag">English (RMIT English program)</span><span class="tag">Chinese (HSK 4)</span></div><p style="font-size:.88rem;color:var(--muted);margin-top:6px">China is one of Vietnam's largest trading partners. Speaking Chinese at HSK 4 lets me hold everyday business conversations with Chinese-speaking clients and suppliers, and shows respect before the deal even starts.</p></div>
         <div class="skillrow"><small>Selling &amp; communication</small><div class="tags"><span class="tag">Presenting</span><span class="tag">Pitching a solution</span><span class="tag">Cross-cultural communication</span><span class="tag">Interviewing</span></div></div>
         <div class="skillrow"><small>Analysis</small><div class="tags"><span class="tag">Market &amp; industry research</span><span class="tag">Supply chain analysis</span><span class="tag">Policy &amp; FDI analysis</span><span class="tag">Report writing</span></div></div>
-        <div class="skillrow"><small>Tools</small><div class="tags"><span class="tag">Microsoft Excel</span><span class="tag">PowerPoint</span><span class="tag">Canva <span class="ph">[confirm]</span></span><span class="tag">Figma (team prototype)</span><span class="tag">AI tools (verified use)</span></div></div>
+        <div class="skillrow"><small>Tools</small><div class="tags"><span class="tag">Microsoft Excel</span><span class="tag">PowerPoint</span><span class="tag">Figma (team prototype)</span><span class="tag">AI tools (verified use)</span></div></div>
         <div class="skillrow"><small>Frameworks</small><div class="tags"><span class="tag">GLOBE</span><span class="tag">Job Demands-Resources</span><span class="tag">STAR</span><span class="tag">Action × Impact × Result</span></div></div>
       </div>
       <div class="box reveal">
@@ -470,7 +471,6 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
         <div class="course"><span>Political Economy of Global Business</span><span>FDI brief</span></div>
         <div class="course"><span>Global Trade Operations</span><span>Individual report</span></div>
         <div class="course"><span>Business Graduate Folio</span><span>Capstone</span></div>
-        <div class="course"><span class="ph">[Add another course, e.g. marketing or negotiation]</span><span></span></div>
       </div>
     </div>
   </div>
@@ -547,8 +547,8 @@ const projects = [
    challenge:"Hospitality staff face emotional labour that can't be removed: angry guests, long shifts, the pressure to always smile. Our brief was to design workplace training that tackles a real psychosocial hazard.",
    role:"I played the hotel manager who introduces the CARE app to the team in our seven-minute video, and co-presented the project to the class.",
    approach:"We chose the Job Demands-Resources model: if demands can't be removed, add resources. We scripted a story, filmed it, and designed CARE (Check, Assess, Respond, Empower) as the resource.",
-   outcome:"Distinction, with positive lecturer feedback. <span class='ph'>[optional: one line of the lecturer's feedback, quoted]</span>",
-   evidence:"<span class='ph'>[Add 1–2 screenshots: a still from the video (no faces if teammates object) and the CARE app dashboard. Save in images/ and replace this line.]</span>",
+   outcome:"Distinction. Our lecturer said the video &ldquo;demonstrated creativity and engagement, the flow was logical and the use of visual elements was well presented&rdquo;.",
+   evidence:"<h4>CARE app prototype (swipe →)</h4><div class='gallery'><figure><a href='care-checkin.jpg' target='_blank'><img src='care-checkin.jpg' alt='CARE app prototype slide: Check-in: one-touch mood check, support options and the manager dashboard'></a><figcaption>Check-in: one-touch mood check, support options and the manager dashboard</figcaption></figure><figure><a href='care-learn.jpg' target='_blank'><img src='care-learn.jpg' alt='CARE app prototype slide: Learn: AI training coach and micro-learning courses'></a><figcaption>Learn: AI training coach and micro-learning courses</figcaption></figure><figure><a href='care-activities.jpg' target='_blank'><img src='care-activities.jpg' alt='CARE app prototype slide: Activities: guided breathing, 1-minute resets and daily wellbeing tasks'></a><figcaption>Activities: guided breathing, 1-minute resets and daily wellbeing tasks</figcaption></figure><figure><a href='care-rewards.jpg' target='_blank'><img src='care-rewards.jpg' alt='CARE app prototype slide: Rewards: CARE points, badges and a reward exchange'></a><figcaption>Rewards: CARE points, badges and a reward exchange</figcaption></figure></div><h4>Lecturer feedback</h4><div class='fb'>&ldquo;Training Video: demonstrated creativity and engagement, the flow was logical and the use of visual elements was well presented.&rdquo;</div><div class='fb'>&ldquo;The reflection was well-organized, noting how digital prototyping converts theory into visualization.&rdquo;</div><p><b>What I would improve:</b> the feedback also said the link between wellbeing theory and the industry's practical challenges could have been stronger, with more explicit &ldquo;translation&rdquo; of theory into tailored strategies. I now make that link explicit in every project: theory, then what it means for this client.</p>",
    reflection:"Our topic began with a chat mix-up between \"hospital\" and \"hospitality\", which pushed us into a real discussion about service work. I used to think workplace safety meant machines and physical injuries. This project showed me emotional exhaustion is just as serious, and made me sceptical of training that tells employees to \"cope better\". We coordinated mostly on Messenger, which taught us to write precise requests but slowed down catching problems. Next time I'll schedule one mid-project call to test everything together.",
    skills:["Video storytelling","Product pitching","Teamwork (5)","JD-R model","Figma prototype"]}},
  {id:"PRJ-02",grade:"850 / 1000",title:"Microsoft Office Specialist: Excel 2019 Associate",
@@ -566,16 +566,16 @@ const projects = [
    skills:["Excel tables","Data organisation","Self-directed learning"]}},
  {id:"PRJ-03",grade:"INDUSTRY",title:"Communicating Across Cultures: KPMG Korean Desk",
   meta:"Le Van Vinh and team of 6 · November 2024 · BUSM4699 Cross-Cultural Management · RMIT University Vietnam",
-  summary:"A consultancy project on communication in multinational teams, built on interviews with three KPMG managers.",
+  summary:"A consultancy project on communication in multinational teams, built on interviews with three KPMG managers, including a face-to-face visit to KPMG's Ho Chi Minh City office.",
   why:"International sales means selling across cultures. How a message is delivered can matter as much as the message itself.",
   f:["connected","expert","ethical"],
   case:{
    challenge:"Korean leaders and Vietnamese staff at a professional services firm were misreading each other, especially in virtual, text-based work.",
    role:"I presented the GLOBE framework section, linking cultural dimensions to our interview questions, and contributed to research and interview questions on leadership and decision-making.",
-   approach:"Three semi-structured interviews with KPMG managers, analysed through GLOBE and related cultural frameworks.",
+   approach:"We prepared interview questions from the GLOBE framework, then met a KPMG manager face to face at their office and interviewed two more managers. I listened for real examples, not textbook answers, and we analysed the findings through GLOBE and related cultural frameworks.",
    outcome:"We recommended cross-cultural training, a shared guide to non-verbal norms, more in-person contact and a cultural liaison role.",
-   evidence:"<span class='ph'>[Add one slide image, e.g. your GLOBE slide, as images/kpmg-globe.jpg]</span>",
-   reflection:"I assumed good English was enough to work internationally. The interviews showed me misunderstandings often come from what isn't said: gestures, hierarchy, tone. Two years later my own team hit exactly the text-only problem on Messenger. Now I prepare for cross-cultural meetings by learning the other side's communication style first.",
+   evidence:"<a href='kpmg-visit.jpg' target='_blank'><img src='kpmg-visit.jpg' alt='Le Van Vinh and his Cross-Cultural Management team with KPMG staff at the KPMG office in Ho Chi Minh City' style='border-radius:10px;border:1px solid var(--line);margin-bottom:8px'></a><em style='font-size:.85rem;color:var(--muted)'>Our team after the face-to-face conversation with a KPMG manager at KPMG's Ho Chi Minh City office, November 2024.</em>",
+   reflection:"Walking into KPMG's office, I was nervous: it was my first time asking a real manager questions as a professional, not as a student. Hearing the manager describe everyday misunderstandings between Korean and Vietnamese colleagues made the theory from class feel real. I assumed good English was enough to work internationally. The interviews showed me misunderstandings often come from what isn't said: gestures, hierarchy, tone. Two years later my own team hit exactly the text-only problem on Messenger. Now I prepare for cross-cultural meetings by learning the other side's communication style first.",
    skills:["Interviewing","GLOBE framework","Presenting","Cross-cultural analysis"]}},
  {id:"PRJ-04",grade:"POLICY",title:"Reconfiguring FDI for ASEAN Competitiveness",
   meta:"Le Van Vinh and team of 5 · Semester 2, 2025 · BUSM4696 Political Economy of Global Business · RMIT University Vietnam",
@@ -587,7 +587,7 @@ const projects = [
    role:"One of five team members who researched the data, built the analysis and developed the two recommendations together.",
    approach:"Data analysis of regional FDI flows, then options tested for cost, timeline and limitations.",
    outcome:"Two recommendations: a Targeted Semiconductor Talent Compact, and a Green Power and SME Linkage Compact.",
-   evidence:"<span class='ph'>[Add the brief's cover or key chart as images/fdi-brief.jpg]</span>",
+   evidence:"The full policy brief is available on request.",
    reflection:"Writing for a government decision-maker forced us from describing problems to proposing something feasible. A good recommendation must survive the question \"who pays, and why would they agree?\", the same question every sales proposal has to answer for a client.",
    skills:["Policy writing","Data analysis","Feasibility testing","Teamwork (5)"]}},
  {id:"PRJ-05",grade:"INDIVIDUAL",title:"Supply Chain Disruption and Vietnam's Household Products Industry",
@@ -600,7 +600,7 @@ const projects = [
    role:"Sole author: research, structure, analysis and recommendations.",
    approach:"Desk research on disruption events, trade data and Vietnam's national chemical industry plan.",
    outcome:"Recommended domestic sourcing supported by the national plan, and blockchain and AI to speed up trade documentation.",
-   evidence:"<span class='ph'>[Add the report's cover page as images/gto-report.jpg]</span>",
+   evidence:"The full report is available on request.",
    reflection:"This 2,500-word report had no team to share the load, so I planned my own research and structure. Compared with my early setback, it showed me I could now manage a long, data-heavy report on my own from start to finish.",
    skills:["Independent research","Supply chain analysis","Report writing"]}}
 ];
