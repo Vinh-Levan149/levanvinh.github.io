@@ -139,8 +139,6 @@ h3{font-size:1.2rem}
 .card .btn{margin-top:auto;align-self:flex-start;padding:9px 16px;font-size:.88rem}
 
 .gallery{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-bottom:10px}.gallery figure{flex:0 0 88%;scroll-snap-align:start;min-width:0}.gallery img{border-radius:10px;border:1px solid var(--line)}.gallery figcaption{font-size:.82rem;color:var(--muted);margin-top:4px}.fb{border-left:4px solid var(--gold);padding:8px 14px;margin:12px 0;background:var(--chip);border-radius:0 10px 10px 0;font-size:.92rem}
-.sports{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:center;margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px}.sports img{border-radius:14px;aspect-ratio:3/4;object-fit:cover;width:100%}.medal{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.medal:last-of-type{border:0}.medal .g{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe08a,#d9a441 60%,#a8781f);flex:none}.medal small{display:block;color:var(--muted);font-size:.82rem}@media(max-width:700px){.sports{grid-template-columns:1fr}.sports img{max-width:280px}}
-.card .rd{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.84rem;margin:2px 0 6px;color:var(--ink)}.card .rd b{color:var(--teal)}
 /* modal */
 dialog{border:0;border-radius:22px;max-width:860px;width:calc(100% - 28px);max-height:90vh;padding:0;background:var(--paper);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35)}
 dialog::backdrop{background:rgba(8,15,30,.6);backdrop-filter:blur(3px)}
@@ -210,7 +208,7 @@ dialog::backdrop{background:rgba(8,15,30,.6);backdrop-filter:blur(3px)}
 .stamp .seal{width:54px;height:54px;border-radius:50%;border:3px double var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:700;font-size:.75rem;margin-bottom:12px;transform:rotate(-12deg)}
 .stamp h3{font-size:1.05rem}
 .stamp p{font-size:.85rem;color:var(--muted);margin-top:6px}
-.plan{margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.plan{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .plan div{background:var(--navy);color:var(--bg);border-radius:16px;padding:20px}
 [data-theme="dark"] .plan div{background:#1f3a66;color:#fff}
 .plan small{display:block;opacity:.75;font-size:.75rem;margin-bottom:6px}
@@ -255,7 +253,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
       <li><a href="#journey">Journey</a></li>
       <li><a href="#capabilities">Capabilities</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#certifications">Achievements</a></li>
+      <li><a href="#certifications">Certifications</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="navtools">
@@ -276,7 +274,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
         <p class="sub">I'm a final-year Global Business student who learns fast, works well in diverse teams and backs ideas with evidence. I'm building a career in international sales.</p>
         <div class="ctas">
           <a class="btn primary" href="#projects">Explore my work →</a>
-          <a class="btn ghost" href="cv.pdf" target="_blank" rel="noopener">View my CV</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
         </div>
       </div>
       <div class="pass reveal" aria-label="Career boarding pass">
@@ -301,7 +299,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
     </div>
 
     <div class="stats reveal">
-      <div class="stat"><b data-count="9">9</b><span>curated artefacts: 5 courses, a certification, a trade fair and career development</span></div>
+      <div class="stat"><b data-count="5">5</b><span>curated artefacts across 4 courses and 1 certification</span></div>
       <div class="stat"><b>DI</b><span>Distinction: Behind the Smile team project (2026)</span></div>
       <div class="stat"><b><span data-count="850">850</span>/1000</b><span>Microsoft Office Specialist: Excel 2019 (pass 700)</span></div>
       <div class="stat"><b data-count="3">3</b><span>KPMG managers interviewed in a cross-cultural study</span></div>
@@ -324,12 +322,12 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
           <img src="profile.jpg" alt="Portrait of Le Van Vinh" onerror="this.remove()">
         </div>
         <ul class="details">
-          <li><span>Based in</span> <span>Ho Chi Minh City, Vietnam</span></li>
-          <li><span>Degree</span> <span>BBus (Global Business)</span></li>
-          <li><span>University</span> <span>RMIT University Vietnam</span></li>
-          <li><span>Graduating</span> <span>April 2027 (expected)</span></li>
-          <li><span>Target role</span> <span>Sales executive / BD trainee</span></li>
-          <li><span>Languages</span> <span>Vietnamese (native) · English (RMIT English program) · Chinese (studying toward HSK 4, test 2027)</span></li>
+          <li><span>Based in</span><span>Ho Chi Minh City, Vietnam</span></li>
+          <li><span>Degree</span><span>BBus (Global Business)</span></li>
+          <li><span>University</span><span>RMIT University Vietnam</span></li>
+          <li><span>Graduating</span><span>April 2027 (expected)</span></li>
+          <li><span>Target role</span><span>Sales executive / BD trainee</span></li>
+          <li><span>Languages</span><span>Vietnamese (native) · English (RMIT English program) · Chinese (HSK 4)</span></li>
         </ul>
       </div>
       <div class="about-text reveal">
@@ -338,7 +336,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
         <p>A disappointing early result taught me to plan, ask for help and keep improving. That habit now shapes how I work, and it's why I see myself as <b>adaptive</b> first. The capability I'm working hardest on is being <b>connected</b>: building a professional network beyond the classroom.</p>
         <p>My goal is to start in international sales, learn the full sales cycle, and grow into a role that builds long-term partnerships between Vietnamese and overseas businesses.</p>
         <div class="tags">
-          <span class="tag">Market research</span><span class="tag">Presenting &amp; pitching</span><span class="tag">Cross-cultural communication</span><span class="tag">Chinese (studying HSK 4)</span><span class="tag">Excel (MOS certified)</span><span class="tag">Teamwork</span><span class="tag">Report writing</span>
+          <span class="tag">Market research</span><span class="tag">Presenting &amp; pitching</span><span class="tag">Cross-cultural communication</span><span class="tag">Chinese (HSK 4)</span><span class="tag">Excel (MOS certified)</span><span class="tag">Teamwork</span><span class="tag">Report writing</span>
         </div>
         <div class="values">
           <div class="value"><b>Customer first</b><span>Start from the client's problem, not the product.</span></div>
@@ -355,7 +353,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
   <div class="wrap">
     <div class="kicker mono">02 / Projects · Destinations</div>
     <h2>Selected work</h2>
-    <p class="lead">Nine artefacts, each chosen because it shows something I'll bring to an international sales team. Open any card for the full case study and my reflection. Filter by capability to see the evidence behind each one.</p>
+    <p class="lead">Five artefacts, each chosen because it shows something I'll bring to an international sales team. Open any card for the full case study and my reflection. Filter by capability to see the evidence behind each one.</p>
     <div class="filters" role="group" aria-label="Filter projects by capability">
       <button class="filter on" data-f="all">All</button>
       <button class="filter" data-f="adaptive">Adaptive</button>
@@ -365,53 +363,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
       <button class="filter" data-f="expert">Expert</button>
       <button class="filter" data-f="ethical">Ethical global citizen</button>
     </div>
-    <div class="cards" id="cards">
-<article class="card reveal" data-f="adaptive digital critical ethical"><div class="code mono"><span>PRJ-01</span><span class="grade">DISTINCTION</span></div>
-   <h3>Behind the Smile: The Perfect Employee Syndrome</h3><div class="rd"><span><b>Role:</b> Team member of 5: played the manager and co-presented</span><span><b>Date:</b> September 2026</span></div><div class="meta">Le Van Vinh and team of 5 · September 2026 · BUSM4773 Work, Health, Safety and Wellbeing · RMIT University Vietnam</div><p>A corporate wellbeing training video about a hotel receptionist who hides exhaustion behind a smile, plus CARE, an app prototype with employee check-ins and a manager dashboard.</p>
-   <div class="why"><b>Why it matters for sales:</b> Sales is front-line work like the hotel desk in our story. I practised pitching a product by starting from the customer's problem.</div>
-   <div class="caps"><span>Adaptive</span><span>Digitally adept</span><span>Critically engaged</span><span>Ethical global citizen</span></div>
-   <button class="btn ghost" data-i="0">View case study →</button></article>
-<article class="card reveal" data-f="digital adaptive expert"><div class="code mono"><span>PRJ-02</span><span class="grade">850 / 1000</span></div>
-   <h3>Microsoft Office Specialist: Excel 2019 Associate</h3><div class="rd"><span><b>Role:</b> Sole candidate (self-directed)</span><span><b>Date:</b> August 2024</span></div><div class="meta">Le Van Vinh · 31 August 2024 · Microsoft, via Certiport (IIG Vietnam)</div><p>An industry certification in Excel. I scored 850 against a pass mark of 700, strongest in tables and table data (83%).</p>
-   <div class="why"><b>Why it matters for sales:</b> Sales teams run on spreadsheets: pipelines, price lists, orders and targets. This shows I can learn a technical skill on my own.</div>
-   <div class="caps"><span>Digitally adept</span><span>Adaptive</span><span>Expert</span></div>
-   <button class="btn ghost" data-i="1">View case study →</button></article>
-<article class="card reveal" data-f="connected expert ethical"><div class="code mono"><span>PRJ-03</span><span class="grade">INDUSTRY</span></div>
-   <h3>Communicating Across Cultures: KPMG Korean Desk</h3><div class="rd"><span><b>Role:</b> Team member of 6: presented the GLOBE section</span><span><b>Date:</b> November 2024</span></div><div class="meta">Le Van Vinh and team of 6 · November 2024 · BUSM4699 Cross-Cultural Management · RMIT University Vietnam</div><p>A consultancy project on communication in multinational teams, built on interviews with three KPMG managers, including a face-to-face visit to KPMG's Ho Chi Minh City office.</p>
-   <div class="why"><b>Why it matters for sales:</b> International sales means selling across cultures. How a message is delivered can matter as much as the message itself.</div>
-   <div class="caps"><span>Connected</span><span>Expert</span><span>Ethical global citizen</span></div>
-   <button class="btn ghost" data-i="2">View case study →</button></article>
-<article class="card reveal" data-f="critical expert ethical"><div class="code mono"><span>PRJ-04</span><span class="grade">POLICY</span></div>
-   <h3>Reconfiguring FDI for ASEAN Competitiveness</h3><div class="rd"><span><b>Role:</b> Team member of 5: research, analysis and recommendations</span><span><b>Date:</b> Semester 2, 2025</span></div><div class="meta">Le Van Vinh and team of 5 · Semester 2, 2025 · BUSM4696 Political Economy of Global Business · RMIT University Vietnam</div><p>A policy brief to Vietnam's Ministry of Planning and Investment on winning foreign investment as supply chains shift through friend-shoring.</p>
-   <div class="why"><b>Why it matters for sales:</b> Sales follows investment. When manufacturers move into Vietnam they need local suppliers, logistics and services.</div>
-   <div class="caps"><span>Critically engaged</span><span>Expert</span><span>Ethical global citizen</span></div>
-   <button class="btn ghost" data-i="3">View case study →</button></article>
-<article class="card reveal" data-f="adaptive expert digital"><div class="code mono"><span>PRJ-05</span><span class="grade">INDIVIDUAL</span></div>
-   <h3>Supply Chain Disruption and Vietnam's Household Products Industry</h3><div class="rd"><span><b>Role:</b> Sole author</span><span><b>Date:</b> Semester 3, 2024</span></div><div class="meta">Le Van Vinh · Semester 3, 2024 · OMGT2321 Global Trade Operations · RMIT University Vietnam</div><p>An individual report on how COVID-19 and the Russia-Ukraine war disrupted supply chains for Vietnam's household and personal products sector.</p>
-   <div class="why"><b>Why it matters for sales:</b> In sales, delivery times and prices depend on the supply chain. Understanding sourcing risk helps me set honest expectations with customers.</div>
-   <div class="caps"><span>Adaptive</span><span>Expert</span><span>Digitally adept</span></div>
-   <button class="btn ghost" data-i="4">View case study →</button></article>
-<article class="card reveal" data-f="connected adaptive ethical"><div class="code mono"><span>PRJ-06</span><span class="grade">IN PROGRESS</span></div>
-   <h3>Learning Chinese for Trade: Studying Toward HSK 4</h3><div class="rd"><span><b>Role:</b> Self-directed learner</span><span><b>Date:</b> Ongoing; HSK 4 test in 2027</span></div><div class="meta">Le Van Vinh · Ongoing · Self-directed · HSK 4 test planned for 2027</div><p>I am studying Chinese at HSK 4 level (intermediate) and plan to sit the official HSK 4 test in 2027.</p>
-   <div class="why"><b>Why it matters for sales:</b> China is Vietnam's largest trading partner. Speaking Chinese will let me talk directly with Chinese-speaking clients and suppliers and build trust faster.</div>
-   <div class="caps"><span>Connected</span><span>Adaptive</span><span>Ethical global citizen</span></div>
-   <button class="btn ghost" data-i="5">View case study →</button></article>
-<article class="card reveal" data-f="adaptive digital connected"><div class="code mono"><span>PRJ-07</span><span class="grade">CAREER</span></div>
-   <h3>Rebuilding My CV with Recruiter Feedback</h3><div class="rd"><span><b>Role:</b> Participant; rebuilt my own CV</span><span><b>Date:</b> December 2026</span></div><div class="meta">Le Van Vinh · December 2026 · Guardian Vietnam Career Launchpad (2 Dec) and RMIT Career Ready Hub workshop (4 Dec)</div><p>Two recruitment sessions, one with Guardian Vietnam's talent acquisition team and one with RMIT's Career Ready Hub, that changed how I write my CV and plan my job search.</p>
-   <div class="why"><b>Why it matters for sales:</b> A sales CV is my first sales pitch. If it cannot get past a recruiter's quick screen or an ATS filter, I never reach the interview.</div>
-   <div class="caps"><span>Adaptive</span><span>Digitally adept</span><span>Connected</span></div>
-   <button class="btn ghost" data-i="6">View case study →</button></article>
-<article class="card reveal" data-f="digital critical adaptive"><div class="code mono"><span>PRJ-08</span><span class="grade">CAPSTONE</span></div>
-   <h3>Building This ePortfolio with AI</h3><div class="rd"><span><b>Role:</b> Designer and editor (built with AI)</span><span><b>Date:</b> November – December 2026</span></div><div class="meta">Le Van Vinh · November – December 2026 · BUSM2585 Business Graduate Folio · RMIT University Vietnam</div><p>This website: a curated, mobile-friendly ePortfolio built with AI assistance, mapped to RMIT's six graduate capabilities as framed by Dr Seng Kiong Kok.</p>
-   <div class="why"><b>Why it matters for sales:</b> Sales teams use digital tools every day. Building this site showed I can use AI productively while staying responsible for every claim.</div>
-   <div class="caps"><span>Digitally adept</span><span>Critically engaged</span><span>Adaptive</span></div>
-   <button class="btn ghost" data-i="7">View case study →</button></article>
-<article class="card reveal" data-f="connected expert adaptive"><div class="code mono"><span>PRJ-09</span><span class="grade">TRADE FAIR</span></div>
-   <h3>Xiamen Stone Exhibition, China</h3><div class="rd"><span><b>Role:</b> Joined the partner meeting in English and Chinese</span><span><b>Date:</b> March 2026</span></div><div class="meta">Le Van Vinh · March 2026 · Xiamen, China · Visit with my family's business</div><p>I attended the Xiamen Stone Exhibition in China and joined a meeting with my family's partner company, KEDA, using both English and Chinese: my first look at international trade from the inside.</p>
-   <div class="why"><b>Why it matters for sales:</b> A trade fair is where international sales happens: suppliers, buyers and partners meeting face to face. I saw how relationships, not just prices, keep cross-border partnerships going.</div>
-   <div class="caps"><span>Connected</span><span>Expert</span><span>Adaptive</span></div>
-   <button class="btn ghost" data-i="8">View case study →</button></article>
-</div>
+    <div class="cards" id="cards"></div>
   </div>
 </section>
 
@@ -422,7 +374,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
     <h2>How I got here</h2>
     <p class="lead">The stops that changed how I work. Gold markers are turning points. Tap any stop to read what happened and what I took from it.</p>
     <div class="timeline">
-      <div class="stop turn reveal"><div class="when mono">Year 1 · 2024</div>
+      <div class="stop turn reveal"><div class="when mono">Year 1</div>
         <details open><summary>An early setback that changed my habits</summary>
           <p>A disappointing result on my first Business Decision Making assignment worried me. It also changed how I learn: I started assignments earlier, asked my lecturer for guidance, learned from seniors who had taken the course, studied with friends, and used AI and online resources to check my understanding.</p>
           <p class="lesson"><b>Lesson:</b> asking for help early is a skill, not a weakness.</p>
@@ -446,11 +398,6 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
         <details><summary>Writing for a decision-maker</summary>
           <p>A team policy brief to Vietnam's Ministry of Planning and Investment on attracting FDI as supply chains shift across ASEAN.</p>
           <p class="lesson"><b>Lesson:</b> every recommendation must answer "who pays, and why would they agree?"</p>
-        </details></div>
-      <div class="stop reveal"><div class="when mono">March 2026</div>
-        <details><summary>Seeing international trade in person</summary>
-          <p>I attended the Xiamen Stone Exhibition in China and joined a meeting with our partner company, KEDA, in English and Chinese, discussing the market, the economic context and orders.</p>
-          <p class="lesson"><b>Lesson:</b> cross-border business runs on relationships built face to face.</p>
         </details></div>
       <div class="stop turn reveal"><div class="when mono">Semester 2, 2026</div>
         <details><summary>Distinction for Behind the Smile</summary>
@@ -510,7 +457,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
     <div class="skillgrid">
       <div class="box reveal">
         <h3>Skill set</h3>
-        <div class="skillrow"><small>Languages</small><div class="tags"><span class="tag">Vietnamese (native)</span><span class="tag">English (RMIT English program)</span><span class="tag">Chinese (studying HSK 4)</span></div><p style="font-size:.88rem;color:var(--muted);margin-top:6px">China is one of Vietnam's largest trading partners. I am studying Chinese at HSK 4 level so I can hold everyday business conversations with Chinese-speaking clients and suppliers. Speaking a partner's language also shows respect before the deal even starts.</p></div>
+        <div class="skillrow"><small>Languages</small><div class="tags"><span class="tag">Vietnamese (native)</span><span class="tag">English (RMIT English program)</span><span class="tag">Chinese (HSK 4)</span></div><p style="font-size:.88rem;color:var(--muted);margin-top:6px">China is one of Vietnam's largest trading partners. Speaking Chinese at HSK 4 lets me hold everyday business conversations with Chinese-speaking clients and suppliers, and shows respect before the deal even starts.</p></div>
         <div class="skillrow"><small>Selling &amp; communication</small><div class="tags"><span class="tag">Presenting</span><span class="tag">Pitching a solution</span><span class="tag">Cross-cultural communication</span><span class="tag">Interviewing</span></div></div>
         <div class="skillrow"><small>Analysis</small><div class="tags"><span class="tag">Market &amp; industry research</span><span class="tag">Supply chain analysis</span><span class="tag">Policy &amp; FDI analysis</span><span class="tag">Report writing</span></div></div>
         <div class="skillrow"><small>Tools</small><div class="tags"><span class="tag">Microsoft Excel</span><span class="tag">PowerPoint</span><span class="tag">Figma (team prototype)</span><span class="tag">AI tools (verified use)</span></div></div>
@@ -533,31 +480,19 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
 <section id="certifications">
   <div class="wrap">
     <div class="kicker mono">06 / Certifications · Stamps collected</div>
-    <h2>Certifications, achievements &amp; development</h2>
-    <p class="lead">Learning outside the syllabus, the career sessions that shaped my CV, and what I have achieved outside the classroom.</p>
+    <h2>Certifications &amp; professional development</h2>
+    <p class="lead">Learning outside the syllabus, and the career sessions that shaped my CV and this portfolio.</p>
     <div class="stamps">
       <div class="stamp reveal"><div class="seal">MOS</div><h3>Microsoft Office Specialist: Excel 2019 Associate</h3><p>Microsoft via Certiport · 31 Aug 2024 · 850/1000</p><a href="mos-excel-certificate.jpg" target="_blank"><img src="mos-excel-certificate.jpg" alt="MOS Excel 2019 Associate certificate" style="border-radius:8px;margin-top:12px;border:1px solid var(--line)"></a><p><a href="mos-excel-score.jpg" target="_blank">View score report ↗</a></p></div>
       <div class="stamp reveal"><div class="seal">AOL</div><h3>Graduate Capability Framework guest lecture</h3><p>Dr Seng Kiong Kok, RMIT · 23 Nov 2026</p></div>
       <div class="stamp reveal"><div class="seal">GVN</div><h3>Career Launchpad: Recruitment insights &amp; resume review</h3><p>Guardian Vietnam Talent Acquisition, at RMIT · 2 Dec 2026</p></div>
       <div class="stamp reveal"><div class="seal">CRH</div><h3>Career Development Workshop: CV, interviews, LinkedIn</h3><p>RMIT Career Ready Hub · 4 Dec 2026</p></div>
     </div>
-    <h3 style="margin-top:46px">Achievements &amp; sports</h3>
-    <div class="sports reveal">
-      <a href="sports-medals.jpg" target="_blank"><img src="sports-medals.jpg" alt="Three gold medals for volleyball, football and pickleball won by Le Van Vinh"></a>
-      <div>
-        <div class="medal"><span class="g" aria-hidden="true"></span><div><b>Gold medal: Football</b><small>Team · External tournament · September 2025</small></div></div>
-        <div class="medal"><span class="g" aria-hidden="true"></span><div><b>Gold medal: Volleyball</b><small>Team · External tournament · June 2026</small></div></div>
-        <div class="medal"><span class="g" aria-hidden="true"></span><div><b>Gold medal: Pickleball</b><small>Doubles, with a partner · External tournament · October 2026</small></div></div>
-        <p style="margin-top:12px;font-size:.92rem"><b style="color:var(--teal)">Why it matters for sales:</b> Team sport taught me to read teammates quickly, stay calm under pressure and come back after losing a point, which are the same habits a sales team needs when chasing targets. Doubles pickleball showed me how much a result depends on trusting one partner, much like a long-term client relationship.</p>
-      </div>
-    </div>
     <h3 style="margin-top:46px">Next destinations</h3>
     <div class="plan">
-      <div class="reveal"><small class="mono">BY 31 JAN 2027</small>Tailor my CV to three international sales job ads and check it in CV360.</div>
-      <div class="reveal"><small class="mono">BY 28 FEB 2027</small>Message ten RMIT alumni in international trade on LinkedIn; aim for two informational conversations.</div>
-      <div class="reveal"><small class="mono">FEB – APR 2027</small>Apply for 15 sales internships or part-time sales roles; aim for one offer before graduation.</div>
-      <div class="reveal"><small class="mono">BY 31 MAR 2027</small>Write five STAR stories, practise in Interview360, and add a sales-style Excel PivotTable dashboard to this site.</div>
-      <div class="reveal"><small class="mono">2027</small>Sit HSK 4, studying 30 minutes a day with a monthly mock test; target at least 180/300.</div>
+      <div class="reveal"><small class="mono">JAN – FEB 2027</small>Build my LinkedIn profile and connect with RMIT alumni working in international sales.</div>
+      <div class="reveal"><small class="mono">BY FEB 2027</small>Strengthen Excel formulas, PivotTables and dashboards using a sales-style dataset.</div>
+      <div class="reveal"><small class="mono">FROM FEB 2027</small>Apply for sales internships and part-time sales roles; track every application.</div>
     </div>
   </div>
 </section>
@@ -573,7 +508,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
         <div class="links">
           <a href="mailto:levanvinh712005@gmail.com"><span>Email</span><span>levanvinh712005@gmail.com</span></a>
           <a href="https://www.linkedin.com/in/l%C3%AA-v%C4%83n-vinh-ba8795319" target="_blank" rel="noopener"><span>LinkedIn</span><span>Lê Văn Vinh ↗</span></a>
-          <a href="cv.pdf" target="_blank" rel="noopener"><span>CV (PDF)</span><span>Download ↗</span></a>
+          <a href="#contact" aria-disabled="true" style="opacity:.6;cursor:default"><span>CV (PDF)</span><span>Coming soon</span></a>
         </div>
       </div>
       <form id="contactForm">
@@ -603,7 +538,7 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:.85rem;text-align:center
 const EMAIL = "levanvinh712005@gmail.com";
 
 const projects = [
- {id:"PRJ-01",role:"Team member of 5: played the manager and co-presented",date:"September 2026",grade:"DISTINCTION",title:"Behind the Smile: The Perfect Employee Syndrome",
+ {id:"PRJ-01",grade:"DISTINCTION",title:"Behind the Smile: The Perfect Employee Syndrome",
   meta:"Le Van Vinh and team of 5 · September 2026 · BUSM4773 Work, Health, Safety and Wellbeing · RMIT University Vietnam",
   summary:"A corporate wellbeing training video about a hotel receptionist who hides exhaustion behind a smile, plus CARE, an app prototype with employee check-ins and a manager dashboard.",
   why:"Sales is front-line work like the hotel desk in our story. I practised pitching a product by starting from the customer's problem.",
@@ -616,7 +551,7 @@ const projects = [
    evidence:"<h4>CARE app prototype (swipe →)</h4><div class='gallery'><figure><a href='care-checkin.jpg' target='_blank'><img src='care-checkin.jpg' alt='CARE app prototype slide: Check-in: one-touch mood check, support options and the manager dashboard'></a><figcaption>Check-in: one-touch mood check, support options and the manager dashboard</figcaption></figure><figure><a href='care-learn.jpg' target='_blank'><img src='care-learn.jpg' alt='CARE app prototype slide: Learn: AI training coach and micro-learning courses'></a><figcaption>Learn: AI training coach and micro-learning courses</figcaption></figure><figure><a href='care-activities.jpg' target='_blank'><img src='care-activities.jpg' alt='CARE app prototype slide: Activities: guided breathing, 1-minute resets and daily wellbeing tasks'></a><figcaption>Activities: guided breathing, 1-minute resets and daily wellbeing tasks</figcaption></figure><figure><a href='care-rewards.jpg' target='_blank'><img src='care-rewards.jpg' alt='CARE app prototype slide: Rewards: CARE points, badges and a reward exchange'></a><figcaption>Rewards: CARE points, badges and a reward exchange</figcaption></figure></div><h4>Lecturer feedback</h4><div class='fb'>&ldquo;Training Video: demonstrated creativity and engagement, the flow was logical and the use of visual elements was well presented.&rdquo;</div><div class='fb'>&ldquo;The reflection was well-organized, noting how digital prototyping converts theory into visualization.&rdquo;</div><p><b>What I would improve:</b> the feedback also said the link between wellbeing theory and the industry's practical challenges could have been stronger, with more explicit &ldquo;translation&rdquo; of theory into tailored strategies. I now make that link explicit in every project: theory, then what it means for this client.</p>",
    reflection:"Our topic began with a chat mix-up between \"hospital\" and \"hospitality\", which pushed us into a real discussion about service work. I used to think workplace safety meant machines and physical injuries. This project showed me emotional exhaustion is just as serious, and made me sceptical of training that tells employees to \"cope better\". We coordinated mostly on Messenger, which taught us to write precise requests but slowed down catching problems. Next time I'll schedule one mid-project call to test everything together.",
    skills:["Video storytelling","Product pitching","Teamwork (5)","JD-R model","Figma prototype"]}},
- {id:"PRJ-02",role:"Sole candidate (self-directed)",date:"August 2024",grade:"850 / 1000",title:"Microsoft Office Specialist: Excel 2019 Associate",
+ {id:"PRJ-02",grade:"850 / 1000",title:"Microsoft Office Specialist: Excel 2019 Associate",
   meta:"Le Van Vinh · 31 August 2024 · Microsoft, via Certiport (IIG Vietnam)",
   summary:"An industry certification in Excel. I scored 850 against a pass mark of 700, strongest in tables and table data (83%).",
   why:"Sales teams run on spreadsheets: pipelines, price lists, orders and targets. This shows I can learn a technical skill on my own.",
@@ -629,7 +564,7 @@ const projects = [
    evidence:"<a href='mos-excel-certificate.jpg' target='_blank'><img src='mos-excel-certificate.jpg' alt='Microsoft Office Specialist Excel 2019 Associate certificate for Le Van Vinh, 31 August 2024' style='border-radius:10px;border:1px solid var(--line);margin-bottom:12px'></a><a href='mos-excel-score.jpg' target='_blank'><img src='mos-excel-score.jpg' alt='Certiport score report: 850 out of 1000, pass mark 700, with section scores' style='border-radius:10px;border:1px solid var(--line);margin-bottom:12px'></a>Verify at verify.certiport.com with code wbsGX-H9mr. Personal ID numbers have been removed from both images.",
    reflection:"Passing gave me confidence, but my section scores tell a more useful story: I was strongest at organising data and weakest at formulas and charts, exactly the skills used for sales forecasting. My next step is PivotTables, lookups and dashboard charts on a sales-style dataset.",
    skills:["Excel tables","Data organisation","Self-directed learning"]}},
- {id:"PRJ-03",role:"Team member of 6: presented the GLOBE section",date:"November 2024",grade:"INDUSTRY",title:"Communicating Across Cultures: KPMG Korean Desk",
+ {id:"PRJ-03",grade:"INDUSTRY",title:"Communicating Across Cultures: KPMG Korean Desk",
   meta:"Le Van Vinh and team of 6 · November 2024 · BUSM4699 Cross-Cultural Management · RMIT University Vietnam",
   summary:"A consultancy project on communication in multinational teams, built on interviews with three KPMG managers, including a face-to-face visit to KPMG's Ho Chi Minh City office.",
   why:"International sales means selling across cultures. How a message is delivered can matter as much as the message itself.",
@@ -642,7 +577,7 @@ const projects = [
    evidence:"<a href='kpmg-visit.jpg' target='_blank'><img src='kpmg-visit.jpg' alt='Le Van Vinh and his Cross-Cultural Management team with KPMG staff at the KPMG office in Ho Chi Minh City' style='border-radius:10px;border:1px solid var(--line);margin-bottom:8px'></a><em style='font-size:.85rem;color:var(--muted)'>Our team after the face-to-face conversation with a KPMG manager at KPMG's Ho Chi Minh City office, November 2024.</em>",
    reflection:"Walking into KPMG's office, I was nervous: it was my first time asking a real manager questions as a professional, not as a student. Hearing the manager describe everyday misunderstandings between Korean and Vietnamese colleagues made the theory from class feel real. I assumed good English was enough to work internationally. The interviews showed me misunderstandings often come from what isn't said: gestures, hierarchy, tone. Two years later my own team hit exactly the text-only problem on Messenger. Now I prepare for cross-cultural meetings by learning the other side's communication style first.",
    skills:["Interviewing","GLOBE framework","Presenting","Cross-cultural analysis"]}},
- {id:"PRJ-04",role:"Team member of 5: research, analysis and recommendations",date:"Semester 2, 2025",grade:"POLICY",title:"Reconfiguring FDI for ASEAN Competitiveness",
+ {id:"PRJ-04",grade:"POLICY",title:"Reconfiguring FDI for ASEAN Competitiveness",
   meta:"Le Van Vinh and team of 5 · Semester 2, 2025 · BUSM4696 Political Economy of Global Business · RMIT University Vietnam",
   summary:"A policy brief to Vietnam's Ministry of Planning and Investment on winning foreign investment as supply chains shift through friend-shoring.",
   why:"Sales follows investment. When manufacturers move into Vietnam they need local suppliers, logistics and services.",
@@ -655,7 +590,7 @@ const projects = [
    evidence:"The full policy brief is available on request.",
    reflection:"Writing for a government decision-maker forced us from describing problems to proposing something feasible. A good recommendation must survive the question \"who pays, and why would they agree?\", the same question every sales proposal has to answer for a client.",
    skills:["Policy writing","Data analysis","Feasibility testing","Teamwork (5)"]}},
- {id:"PRJ-05",role:"Sole author",date:"Semester 3, 2024",grade:"INDIVIDUAL",title:"Supply Chain Disruption and Vietnam's Household Products Industry",
+ {id:"PRJ-05",grade:"INDIVIDUAL",title:"Supply Chain Disruption and Vietnam's Household Products Industry",
   meta:"Le Van Vinh · Semester 3, 2024 · OMGT2321 Global Trade Operations · RMIT University Vietnam",
   summary:"An individual report on how COVID-19 and the Russia-Ukraine war disrupted supply chains for Vietnam's household and personal products sector.",
   why:"In sales, delivery times and prices depend on the supply chain. Understanding sourcing risk helps me set honest expectations with customers.",
@@ -667,68 +602,16 @@ const projects = [
    outcome:"Recommended domestic sourcing supported by the national plan, and blockchain and AI to speed up trade documentation.",
    evidence:"The full report is available on request.",
    reflection:"This 2,500-word report had no team to share the load, so I planned my own research and structure. Compared with my early setback, it showed me I could now manage a long, data-heavy report on my own from start to finish.",
-   skills:["Independent research","Supply chain analysis","Report writing"]}},
- {id:"PRJ-06",role:"Self-directed learner",date:"Ongoing; HSK 4 test in 2027",grade:"IN PROGRESS",title:"Learning Chinese for Trade: Studying Toward HSK 4",
-  meta:"Le Van Vinh · Ongoing · Self-directed · HSK 4 test planned for 2027",
-  summary:"I am studying Chinese at HSK 4 level (intermediate) and plan to sit the official HSK 4 test in 2027.",
-  why:"China is Vietnam's largest trading partner. Speaking Chinese will let me talk directly with Chinese-speaking clients and suppliers and build trust faster.",
-  f:["connected","adaptive","ethical"],
-  case:{
-   challenge:"Much of Vietnam's trade runs through Chinese-speaking partners, and English alone does not always build a close working relationship.",
-   role:"Self-directed learner: I study Chinese alongside my degree, at HSK 4 level.",
-   approach:"Regular study of vocabulary, listening and conversation outside my university timetable, and using Chinese in real situations such as my visit to the Xiamen Stone Exhibition.",
-   outcome:"Work in progress: my goal is to pass HSK 4 in 2027 and add a third working language to Vietnamese and English.",
-   evidence:"Official HSK 4 result to be added after my 2027 test.",
-   reflection:"Learning a third language is teaching me patience and routine: progress comes from small daily practice, not last-minute effort, the same habit that turned my Year 1 setback around. I am including it unfinished on purpose, because it shows where I am heading, not only where I have been.",
-   skills:["Chinese (studying HSK 4)","Cross-cultural communication","Self-directed learning"]}},
- {id:"PRJ-07",role:"Participant; rebuilt my own CV",date:"December 2026",grade:"CAREER",title:"Rebuilding My CV with Recruiter Feedback",
-  meta:"Le Van Vinh · December 2026 · Guardian Vietnam Career Launchpad (2 Dec) and RMIT Career Ready Hub workshop (4 Dec)",
-  summary:"Two recruitment sessions, one with Guardian Vietnam's talent acquisition team and one with RMIT's Career Ready Hub, that changed how I write my CV and plan my job search.",
-  why:"A sales CV is my first sales pitch. If it cannot get past a recruiter's quick screen or an ATS filter, I never reach the interview.",
-  f:["adaptive","digital","connected"],
-  case:{
-   challenge:"I had no CV and no work experience, and I did not know how recruiters actually screen applications.",
-   role:"I attended both sessions, took notes on live CV feedback, and used the insights to rebuild my own CV.",
-   approach:"From Guardian Vietnam I used the Job → Evidence → CV method and the Action × Impact × Result formula. From the Career Ready Hub I learned how ATS screening works, the STAR method for interviews, and specific (not generic) AI prompting for tailoring applications.",
-   outcome:"A new CV draft built around evidence from my artefacts, and a job-search plan that includes networking for the hidden job market.",
-   evidence:"My full reflection on these sessions is in my CV Valuation and Recruitment Process report.",
-   reflection:"The biggest shock was the recruitment funnel: how few applications ever reach an interview. I used to describe myself with adjectives; now every line on my CV starts with an action and ends with a result I can prove. It also showed me my gap: I need real work experience, so applying for internships is now the first step of my plan.",
-   skills:["CV writing","ATS optimisation","STAR interviewing","AI prompting"]}},
- {id:"PRJ-08",role:"Designer and editor (built with AI)",date:"November – December 2026",grade:"CAPSTONE",title:"Building This ePortfolio with AI",
-  meta:"Le Van Vinh · November – December 2026 · BUSM2585 Business Graduate Folio · RMIT University Vietnam",
-  summary:"This website: a curated, mobile-friendly ePortfolio built with AI assistance, mapped to RMIT's six graduate capabilities as framed by Dr Seng Kiong Kok.",
-  why:"Sales teams use digital tools every day. Building this site showed I can use AI productively while staying responsible for every claim.",
-  f:["digital","critical","adaptive"],
-  case:{
-   challenge:"Turn three years of coursework into a clear professional story for employers in international sales.",
-   role:"I chose the artefacts, supplied the facts and evidence, reviewed every section, and published the site on GitHub Pages.",
-   approach:"I planned the structure, used AI to draft code and wording, then checked dates, names and claims myself and removed private information such as ID numbers from certificates.",
-   outcome:"A public portfolio with nine artefacts, each linked to graduate capabilities and to my career direction.",
-   evidence:"You are looking at it. Built with AI assistance; all content reviewed and verified by me.",
-   reflection:"Dr Seng's idea that everyone has all six capabilities, but one leads, helped me see myself as adaptive rather than just 'a student with no experience'. Using AI here taught me where it helps (speed, structure) and where I must lead (facts, judgement, my own voice).",
-   skills:["AI-assisted web building","Self-presentation","Fact-checking","GitHub Pages"]}},
- {id:"PRJ-09",role:"Joined the partner meeting in English and Chinese",date:"March 2026",grade:"TRADE FAIR",title:"Xiamen Stone Exhibition, China",
-  meta:"Le Van Vinh · March 2026 · Xiamen, China · Visit with my family's business",
-  summary:"I attended the Xiamen Stone Exhibition in China and joined a meeting with my family's partner company, KEDA, using both English and Chinese: my first look at international trade from the inside.",
-  why:"A trade fair is where international sales happens: suppliers, buyers and partners meeting face to face. I saw how relationships, not just prices, keep cross-border partnerships going.",
-  f:["connected","expert","adaptive"],
-  case:{
-   challenge:"My family's business works with a partner company in China. The exhibition was a chance to see the industry and meet that partner in person.",
-   role:"I attended the exhibition and joined the meeting with our partner company, KEDA, taking part in discussions about the economic context, the market and orders.",
-   approach:"I walked the exhibition to see how exhibitors presented their products to international buyers. In the meeting I used both English and Chinese to follow and join the discussion.",
-   outcome:"A first-hand view of an international trade fair and a face-to-face relationship with a real overseas partner.",
-   evidence:"<a href='xiamen-keda.jpg' target='_blank'><img src='xiamen-keda.jpg' alt='Le Van Vinh with representatives of partner company KEDA at their stand, Xiamen Stone Exhibition, March 2026' style='border-radius:10px;border:1px solid var(--line);margin-bottom:8px'></a><em style='font-size:.85rem;color:var(--muted)'>With our partner company KEDA at their stand, Xiamen Stone Exhibition, March 2026.</em><p style='margin-top:10px'>The business discussed is confidential, so I share only a summary here.</p>",
-   reflection:"In class, international trade was data and frameworks. In Xiamen it was people: handshakes, small talk and trust built over time. It connected directly to what the KPMG managers told us: in-person contact fixes misunderstandings that messages cannot. It also showed me why my Chinese matters, and made me more certain that I want a career in international sales.",
-   skills:["Trade fair experience","Business relationships","Chinese in use","Cross-cultural communication"]}}
+   skills:["Independent research","Supply chain analysis","Report writing"]}}
 ];
 const capName={adaptive:"Adaptive",connected:"Connected",digital:"Digitally adept",critical:"Critically engaged",expert:"Expert",ethical:"Ethical global citizen"};
 
 const cards=document.getElementById("cards");
-if(!cards.children.length)projects.forEach((p,i)=>{
+projects.forEach((p,i)=>{
   const c=document.createElement("article");
   c.className="card reveal";c.dataset.f=p.f.join(" ");
   c.innerHTML=`<div class="code mono"><span>${p.id}</span><span class="grade">${p.grade}</span></div>
-   <h3>${p.title}</h3><div class="rd"><span><b>Role:</b> ${p.role}</span><span><b>Date:</b> ${p.date}</span></div><div class="meta">${p.meta}</div><p>${p.summary}</p>
+   <h3>${p.title}</h3><div class="meta">${p.meta}</div><p>${p.summary}</p>
    <div class="why"><b>Why it matters for sales:</b> ${p.why}</div>
    <div class="caps">${p.f.map(x=>`<span>${capName[x]}</span>`).join("")}</div>
    <button class="btn ghost" data-i="${i}">View case study →</button>`;
